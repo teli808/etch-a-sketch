@@ -8,7 +8,8 @@ function setUpGrid() {
 
         // Hover effect
         newSquare.addEventListener("mouseover", addHoverEffect);
-
+        newSquare.addEventListener("mouseleave", removeHoverEffect);
+        
         grid.appendChild(newSquare);
     }
 }
@@ -16,6 +17,11 @@ function setUpGrid() {
 function addHoverEffect(event) {
     const gridSquare = event.target;
     gridSquare.style.backgroundColor = "black";
+}
+
+function removeHoverEffect(event) {
+    const gridSquare = event.target;
+    gridSquare.style.backgroundColor = "white";
 }
 
 setUpGrid();
