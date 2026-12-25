@@ -3,14 +3,12 @@
     flex-wrap: wrap;
     justify-content: center;
     align-content: flex-start;
-    width: 960px;
-    height: 960px;
+    width: 800px;
+    height: 800px;
 }
 
 .grid-square {
-    /* width: 200px;
-    height: 200px; */
-    /* background-color: black; */
     border: 1px solid;
-    flex-basis: 1 1 1;
 }
+
+/* Main issue is dealing with overflow squares */
