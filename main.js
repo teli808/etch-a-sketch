@@ -1,7 +1,7 @@
-function setUpGrid() {
+function setUpGrid(numOfSquares = 16) {
     const grid = document.querySelector(".grid-container");
 
-    for (let x = 0; x < 16; x++) {
+    for (let x = 0; x < numOfSquares; x++) {
         const newSquare = document.createElement("div");
 
         newSquare.setAttribute("class", "grid-square");
@@ -12,6 +12,26 @@ function setUpGrid() {
         
         grid.appendChild(newSquare);
     }
+}
+
+function setUpButtonListener() {
+    const button = document.querySelector("button");
+    button.addEventListener("click", changeGrid);
+}
+
+function changeGrid() {
+    const numOfSquares = prompt("How many squares do you want? Limit is 100.");
+
+    if (numOfSquares > 100) return;
+
+    wipeGrid();
+
+    setUpGrid(numOfSquares);
+}
+
+function wipeGrid() {
+    const grid = document.querySelector(".grid-container");
+    grid.replaceChildren();
 }
 
 function addHoverEffect(event) {
@@ -25,3 +45,4 @@ function removeHoverEffect(event) {
 }
 
 setUpGrid();
+setUpButtonListener();
