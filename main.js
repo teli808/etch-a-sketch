@@ -1,7 +1,7 @@
 function setUpGrid(rowsAndColumns = 16) {
     const grid = document.querySelector(".grid-container");
 
-    // Current problem: It is 64 x 64, not 64 squares total.
+    // Current problem: For 16 x 16, is showing 15 squares in a row and but 17 columns
 
     // Step one: get the width of the current container
     const gridDimension = grid.offsetWidth; // width & height are the same
@@ -21,6 +21,9 @@ function setUpGrid(rowsAndColumns = 16) {
         // Step three: Set the square size
         newSquare.style.width = squareDimension;
         newSquare.style.height = squareDimension;
+
+        // Step four: Set the square padding
+        newSquare.style.padding = "0px";
 
         // Hover effect
         newSquare.addEventListener("mouseover", addHoverEffect);
