@@ -41,13 +41,20 @@ function wipeGrid() {
 
 function addHoverEffect(event) {
     const gridSquare = event.target;
-    gridSquare.style.backgroundColor = "black";
+
+    //Check to see color hasn't already changed
+    if (event.target.style.backgroundColor === "") {
+        gridSquare.style.backgroundColor = randomizeColor();
+    }
 }
 
-// function removeHoverEffect(event) {
-//     const gridSquare = event.target;
-//     gridSquare.style.backgroundColor = "white";
-// }
+function randomizeColor() {
+    const r = Math.random() * 256;
+    const g = Math.random() * 256;
+    const b = Math.random() * 256;
+
+    return `rgb(${r}, ${g}, ${b})`
+}
 
 setUpGrid();
 setUpButtonListener();

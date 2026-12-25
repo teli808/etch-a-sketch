@@ -1,12 +1,11 @@
 .grid-container {
     display: flex;
     flex-wrap: wrap;
-    /* justify-content: center; */
     align-content: flex-start;
     width: 800px;
     height: 800px;
 }
 
 .grid-square {
-    outline: 2px solid #333;
+    outline: 1px solid #333;
 }
